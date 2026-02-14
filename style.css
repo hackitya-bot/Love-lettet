@@ -1,0 +1,52 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f7c8d4, #fde2e4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Georgia', serif;
+}
+
+.card {
+    background: #fffaf5;
+    max-width: 430px;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.date {
+    text-align: right;
+    font-size: 0.9rem;
+    color: #999;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: #c94b6a;
+    margin-bottom: 18px;
+}
+
+.letter {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.sign {
+    font-size: 1.1rem;
+    color: #c94b6a;
+    margin-bottom: 25px;
+}
+
+.qr-box {
+    text-align: center;
+}
+
+.qr-box p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Nitika ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="card">
+    <div class="date">14 February ❤️</div>
+
+    <h1>My Dearest Nitika,</h1>
+
+    <p class="letter">
+        There are a thousand things I could say,
+        and still none of them would feel enough.
+        <br><br>
+        Somewhere between the smallest conversations
+        and the quiet moments,
+        you became my comfort,
+        my peace,
+        and my safest place.
+        <br><br>
+        When the world feels heavy,
+        the thought of you makes it lighter.
+        When days feel long,
+        your presence makes them softer.
+        <br><br>
+        Loving you isn’t loud or complicated.
+        It’s gentle.
+        It’s warm.
+        It feels like home.
+        <br><br>
+        No matter where life takes us,
+        a part of my heart will always choose you.
+    </p>
+
+    <p class="sign">
+        Always yours,<br>
+        Yours, Aadi ❤️
+    </p>
+
+    <div class="qr-box">
+        <p>Scan this 💌</p>
+        <div id="qrcode"></div>
+    </div>
+</div>
+
+<script>
+    new QRCode(document.getElementById("qrcode"), {
+        text: window.location.href,
+        width: 130,
+        height: 130
+    });
+</script>
+
+</body>
+</html>
